@@ -3,7 +3,7 @@
 //   sábado, 8h30 às 19h30), formas de pagamento, nota 5,0 (2 avaliações), os depoimentos e o logo.
 // - Instagram @vogt_luisa: "CRN-RS 20387", "Nutrição Genética", "Pós Graduação em Nutrigenômica e Modulação da Microbiota
 //   Intestinal", "Na educação alimentar, o feito é melhor do que o perfeito".
-// - Fotos do "Sobre" e da galeria acima do mapa: enviadas pelo estúdio.
+// - Fotos do hero, do "Sobre" e da galeria acima do mapa: enviadas pelo estúdio.
 // - Página de agendamento (Dietitian): nome completo, texto de apresentação, consulta presencial ou por Google Meet,
 //   materiais de apoio, suporte para dúvidas e aplicativo.
 // - Loja digital do Grupo Boticário: link no rodapé.
@@ -94,7 +94,7 @@ export const site = {
     "Aplicativo e suporte entre as consultas",
   ],
   alts: {
-    hero: "",
+    hero: "Nutricionista Luisa Vogt sorrindo, de braços cruzados e camiseta branca, diante de uma parede clara com o monograma LV em verde-sálvia",
     about: "Nutricionista Luisa Vogt sorrindo, sentada em um banco de madeira, de vestido xadrez verde e branco, com plantas e parede de tijolos ao fundo",
     consultorio: "Luisa Vogt sorrindo de olhos fechados, sentada em um balanço redondo com luz neon, diante de uma parede de tijolos com folhagens",
     atendimento: "Retrato de Luisa Vogt, de cabelo preso e brincos dourados, diante de uma parede cinza",

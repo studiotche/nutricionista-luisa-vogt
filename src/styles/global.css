@@ -25,14 +25,15 @@
 }
 
 :root {
-  /* Identidade visual Luisa Vogt, tirada do logo e dos posts dela: verde-sálvia (#9BAC99) e creme (#EFE6DB).
+  /* Identidade visual Luisa Vogt, tirada do logo e dos posts dela: verde-sálvia (#9BAC99) e creme.
+     Os fundos claros seguem o creme rosado da parede da foto do hero (#F2E8E0) e uma versão mais clara dele (#FAF5F0).
      A sálvia clara fica nas ilustrações e seções suaves; uma sálvia mais profunda (#4F6853) vai nos botões e
      destaques e (#48634F) nos blocos com texto claro; o marrom dos posts (#7A4F3A) fica nas etiquetas. */
   --ink: #2A332C;
   --muted: #5B665D;
-  --cream: #F5F1EA;
-  --paper: #FCFAF6;
-  --papper: #FCFAF6;
+  --cream: #F2E8E0;
+  --paper: #FAF5F0;
+  --papper: #FAF5F0;
   --sage: #4F6853;
   --sage-dark: #3E5442;
   --sage-tint: #E3EAE0;
@@ -40,13 +41,13 @@
   --btn-rose-hover: #3E5442;
   --terracotta: #4F6853;
   --terracotta-deep: #3E5442;
-  --terracotta-light: #F0E7DA;
+  --terracotta-light: #F2E8E0;
   /* Números da faixa de diferenciais, sobre a sálvia profunda. */
   --gold: #F3DDCB;
   /* Marrom nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
   --pink: #7A4F3A;
-  --pink-light: #F0E7DA;
-  --coral: #F0E7DA;
+  --pink-light: #F2E8E0;
+  --coral: #F2E8E0;
   --line: rgba(79, 104, 83, 0.18);
   /* Fundo dos blocos com texto claro (faixa de diferenciais, Sobre, contato e rodapé). */
   --block: #48634F;
@@ -500,12 +501,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Creme (#F0E7DA) sobre a sálvia profunda (#48634F): contraste ~5,4:1 (AA). */
+  /* Creme (#F2E8E0) sobre a sálvia profunda (#48634F): contraste ~5,5:1 (AA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Creme (#F5F1EA) sobre a sálvia profunda (#48634F): contraste ~5,9:1 (AA). */
+  /* Creme (#F2E8E0) sobre a sálvia profunda (#48634F): contraste ~5,5:1 (AA). */
   color: var(--cream);
 }
 

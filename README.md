@@ -11,7 +11,7 @@ Tirada do logo e dos posts do Instagram dela:
 | Uso | Token | Cor |
 | --- | --- | --- |
 | Sálvia e creme da marca (ilustrações, logo) | — | `#9BAC99` · `#EFE6DB` |
-| Fundos claros | `--cream` · `--paper` | `#F5F1EA` · `#FCFAF6` |
+| Fundos claros (parede da foto do hero e uma versão mais clara) | `--cream` · `--paper` | `#F2E8E0` · `#FAF5F0` |
 | Botões e destaques dos títulos | `--btn-rose` · `--sage` | `#4F6853` |
 | Blocos com texto claro (diferenciais, Sobre, contato, rodapé) | `--block` | `#48634F` |
 | Etiquetas das seções (marrom dos posts) | `--pink` | `#7A4F3A` |
@@ -35,10 +35,10 @@ Em `public/assets/images/`:
 
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
-| Hero (desktop e celular) | `hero-luisa-vogt.webp` · `hero-mobile-luisa-vogt.webp` | 1920×1000 · 860×900 | Ilustração própria: hélice de DNA com folhas |
+| Hero (desktop e celular) | `hero-luisa-vogt.webp` · `hero-mobile-luisa-vogt.webp` | 1920×1000 · 860×905 (recorte centrado nela, na resolução original) | Foto dela com o monograma LV, enviada pelo estúdio |
 | Sobre | `sobre-luisa-vogt.webp` | 920×1200 | Foto dela no banco, enviada pelo estúdio |
 | Galeria acima do mapa | `luisa-vogt-balanco.webp` · `luisa-vogt-retrato.webp` | 1160×760 | Enviadas pelo estúdio; no retrato, a parede lisa foi continuada dos lados para o rosto caber inteiro |
-| Prévia de link | `og-luisa-vogt.webp` | 1200×630 | Ilustração + logo |
+| Prévia de link | `og-luisa-vogt.webp` | 1200×630 | Foto do hero + logo |
 | Logo | `logo-nutricionista-luisa-vogt.svg` · `-branco.svg` | vetor | Redesenhado sobre o logo do Google |
 | Favicon | `favicon-luisa-vogt.webp` | 256×256 | Monograma LV |
 
@@ -46,7 +46,6 @@ A galeria acima do mapa só aparece quando `assets.consultorio` e `assets.atendi
 
 ## Pendências
 
-- **Foto** da Luisa para o topo, se quiserem trocar a ilustração.
 - **Arquivo original do logo** (SVG ou PDF).
 - **Cupons:** dois códigos ficaram de fora por não dar para identificar a marca no Canva (NUTRILUVOGT com três ícones redondos e VOGT_LUISA com a imagem quebrada). Conferir se todos seguem válidos.
 - **Código de ética (CFN):** confirmar com o CRN se a divulgação de marcas de alimentos e suplementos é permitida no site.
