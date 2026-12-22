@@ -2,7 +2,8 @@
 // - Perfil no Google ("Nutricionista Luisa Vogt"): endereço (sala 18, Centro Histórico), telefone, horários (segunda a
 //   sábado, 8h30 às 19h30), formas de pagamento, nota 5,0 (2 avaliações), os depoimentos e o logo.
 // - Instagram @vogt_luisa: "CRN-RS 20387", "Nutrição Genética", "Pós Graduação em Nutrigenômica e Modulação da Microbiota
-//   Intestinal", "Na educação alimentar, o feito é melhor do que o perfeito" e a foto da seção "Sobre".
+//   Intestinal", "Na educação alimentar, o feito é melhor do que o perfeito".
+// - Fotos do "Sobre" e da galeria acima do mapa: enviadas pelo estúdio.
 // - Página de agendamento (Dietitian): nome completo, texto de apresentação, consulta presencial ou por Google Meet,
 //   materiais de apoio, suporte para dúvidas e aplicativo.
 // - Loja digital do Grupo Boticário: link no rodapé.
@@ -94,9 +95,9 @@ export const site = {
   ],
   alts: {
     hero: "",
-    about: "Nutricionista Luisa Vogt sorrindo, de camiseta branca e cabelo preso",
-    consultorio: "",
-    atendimento: "",
+    about: "Nutricionista Luisa Vogt sorrindo, sentada em um banco de madeira, de vestido xadrez verde e branco, com plantas e parede de tijolos ao fundo",
+    consultorio: "Luisa Vogt sorrindo de olhos fechados, sentada em um balanço redondo com luz neon, diante de uma parede de tijolos com folhagens",
+    atendimento: "Retrato de Luisa Vogt, de cabelo preso e brincos dourados, diante de uma parede cinza",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-luisa-vogt.svg",
@@ -106,9 +107,9 @@ export const site = {
     about: "/assets/images/sobre-luisa-vogt.webp",
     processBg: "/assets/images/fundo-folhas-luisa-vogt.webp",
     favicon: "/assets/images/favicon-luisa-vogt.webp",
-    // Galeria acima do mapa (1160×760, .webp). Enquanto estiverem vazias, a galeria não aparece.
-    consultorio: "" as string,
-    atendimento: "" as string,
+    // Galeria acima do mapa (1160×760, .webp). Se ficarem vazias, a galeria some.
+    consultorio: "/assets/images/luisa-vogt-balanco.webp" as string,
+    atendimento: "/assets/images/luisa-vogt-retrato.webp" as string,
   },
 } as const;
 

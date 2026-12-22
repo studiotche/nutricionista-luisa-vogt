@@ -24,7 +24,7 @@ A sálvia clara da marca não tem contraste para texto branco (2,4:1), por isso 
 Tudo está em `src/data/site.ts`. Fontes:
 
 - Perfil no Google: endereço, telefone, horários, formas de pagamento, nota 5,0 (2 avaliações), depoimentos e logo.
-- Instagram [@vogt_luisa](https://www.instagram.com/vogt_luisa/): CRN-RS 20387, nutrição genética, pós-graduação em Nutrigenômica e Modulação da Microbiota Intestinal, a frase "o feito é melhor do que o perfeito" e a foto do Sobre.
+- Instagram [@vogt_luisa](https://www.instagram.com/vogt_luisa/): CRN-RS 20387, nutrição genética, pós-graduação em Nutrigenômica e Modulação da Microbiota Intestinal, e a frase "o feito é melhor do que o perfeito".
 - [Agenda online (Dietitian)](https://agendamento.app.dietitian.com.br/luisavogt): apresentação, modalidades e o que o acompanhamento inclui. É o destino dos botões "Agendar" (`bookingUrl`).
 - Canva "CUPONS": e-mail e os cupons das marcas parceiras (`coupons`; com a lista vazia, a seção e os links do menu somem).
 - Loja digital do Grupo Boticário: link no rodapé (`store`; some se ficar vazio).
@@ -36,7 +36,8 @@ Em `public/assets/images/`:
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
 | Hero (desktop e celular) | `hero-luisa-vogt.webp` · `hero-mobile-luisa-vogt.webp` | 1920×1000 · 860×900 | Ilustração própria: hélice de DNA com folhas |
-| Sobre | `sobre-luisa-vogt.webp` | 920×1200 | Foto do Instagram (em baixa resolução) na moldura em arco |
+| Sobre | `sobre-luisa-vogt.webp` | 920×1200 | Foto dela no banco, enviada pelo estúdio |
+| Galeria acima do mapa | `luisa-vogt-balanco.webp` · `luisa-vogt-retrato.webp` | 1160×760 | Enviadas pelo estúdio; no retrato, a parede lisa foi continuada dos lados para o rosto caber inteiro |
 | Prévia de link | `og-luisa-vogt.webp` | 1200×630 | Ilustração + logo |
 | Logo | `logo-nutricionista-luisa-vogt.svg` · `-branco.svg` | vetor | Redesenhado sobre o logo do Google |
 | Favicon | `favicon-luisa-vogt.webp` | 256×256 | Monograma LV |
@@ -45,7 +46,7 @@ A galeria acima do mapa só aparece quando `assets.consultorio` e `assets.atendi
 
 ## Pendências
 
-- **Fotos** em alta da Luisa (topo e Sobre) e do consultório (galeria).
+- **Foto** da Luisa para o topo, se quiserem trocar a ilustração.
 - **Arquivo original do logo** (SVG ou PDF).
 - **Cupons:** dois códigos ficaram de fora por não dar para identificar a marca no Canva (NUTRILUVOGT com três ícones redondos e VOGT_LUISA com a imagem quebrada). Conferir se todos seguem válidos.
 - **Código de ética (CFN):** confirmar com o CRN se a divulgação de marcas de alimentos e suplementos é permitida no site.
