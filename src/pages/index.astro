@@ -575,14 +575,35 @@ const jsonLd = {
                 </h2>
               </div>
               <p>
-                Toque no código para copiar e use no site da marca. São parcerias
-                opcionais: o seu plano não depende de nenhum produto.
+                Toque no código para copiar e no logo para abrir a loja da marca. São
+                parcerias opcionais: o seu plano não depende de nenhum produto.
               </p>
             </div>
             <ul class="coupon-grid">
               {coupons.map((coupon) => (
                 <li class="coupon">
-                  <span class="coupon-brand">{coupon.brand}</span>
+                  <a
+                    class="coupon-store"
+                    href={coupon.url}
+                    target="_blank"
+                    rel="sponsored noopener"
+                    aria-label={`Abrir a loja da ${coupon.brand} em nova aba`}
+                  >
+                    <span class="coupon-logo" style={coupon.logoBg && `background:${coupon.logoBg}`}>
+                      <img
+                        src={asset(`/assets/images/marcas/${coupon.logo}.webp`)}
+                        alt={coupon.brand}
+                        width="360"
+                        height="144"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </span>
+                    <span class="coupon-visit">
+                      Ir para a loja
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+                    </span>
+                  </a>
                   <button
                     class="coupon-code"
                     type="button"

@@ -26,7 +26,7 @@ Tudo está em `src/data/site.ts`. Fontes:
 - Perfil no Google: endereço, telefone, horários, formas de pagamento, nota 5,0 (2 avaliações), depoimentos e logo.
 - Instagram [@vogt_luisa](https://www.instagram.com/vogt_luisa/): CRN-RS 20387, nutrição genética, pós-graduação em Nutrigenômica e Modulação da Microbiota Intestinal, e a frase "o feito é melhor do que o perfeito".
 - [Agenda online (Dietitian)](https://agendamento.app.dietitian.com.br/luisavogt): apresentação, modalidades e o que o acompanhamento inclui. É o destino dos botões "Agendar" (`bookingUrl`).
-- Canva "CUPONS": e-mail e os cupons das marcas parceiras (`coupons`; com a lista vazia, a seção e os links do menu somem).
+- Canva "CUPONS" (https://canva.link/cuponsdedescontodanutrilu, na bio do Instagram): e-mail, cupons, logos e links das lojas (`coupons`; com a lista vazia, a seção e os links do menu somem). Os links entraram sem os parâmetros de anúncio que vinham no Canva. Logos em `public/assets/images/marcas` (360×144, WebP); Pinc, Jui, Housewhey, Profile Health, Naked, Bready e Caffeine Army vieram do site oficial da marca.
 - Loja digital do Grupo Boticário: link no rodapé (`store`; some se ficar vazio).
 
 ## Imagens
@@ -47,7 +47,7 @@ A galeria acima do mapa só aparece quando `assets.consultorio` e `assets.atendi
 ## Pendências
 
 - **Arquivo original do logo** (SVG ou PDF).
-- **Cupons:** dois códigos ficaram de fora por não dar para identificar a marca no Canva (NUTRILUVOGT com três ícones redondos e VOGT_LUISA com a imagem quebrada). Conferir se todos seguem válidos.
+- **Cupons:** Nutflav (NUTRILUVOGT) está fora porque o site da marca estava em manutenção em 22/12/2026. VOGT_LUISA está fora porque a imagem da marca está quebrada no Canva. Conferir se todos os códigos seguem válidos.
 - **Código de ética (CFN):** confirmar com o CRN se a divulgação de marcas de alimentos e suplementos é permitida no site.
 - **Textos das áreas de atuação:** redigidos a partir da bio dela; conferir com a profissional.
 

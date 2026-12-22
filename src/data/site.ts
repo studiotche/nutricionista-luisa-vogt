@@ -232,31 +232,44 @@ export const faqs = [
 // Com a lista vazia, a seção e os links do menu somem.
 // Ficaram de fora dois códigos sem marca identificável no arquivo: NUTRILUVOGT (três ícones redondos) e VOGT_LUISA
 // (imagem quebrada).
-export const coupons: { brand: string; code: string }[] = [
-  { brand: "+Mu", code: "NUTRILUISAVOGT" },
-  { brand: "Bhava", code: "NUTRILUVOGT" },
-  { brand: "Brazô", code: "NUTRILUISA10" },
-  { brand: "Bready", code: "NUTRILUISAVOGT" },
-  { brand: "Central Nutrition", code: "NUTRILUVOGT" },
-  { brand: "Dux Human Health", code: "PACLUISAVOGT" },
-  { brand: "Grano Square", code: "NUTRILUVOGT" },
-  { brand: "House Whey", code: "NUTRILUVOGT" },
-  { brand: "Irreal Snacks", code: "NUTRILUVOGT" },
-  { brand: "Jui", code: "NUTRILUISAVOGT" },
-  { brand: "Mahta", code: "NUTRILUVOGTMAHTA" },
-  { brand: "Maïs Pura", code: "LUROCHA" },
-  { brand: "Naked", code: "NUTRILUVOGT10" },
-  { brand: "Natural Pure", code: "LUISA20387" },
-  { brand: "New Nutrition", code: "NUTRILUISAVOGT" },
-  { brand: "Nutflav", code: "NUTRILUVOGT" },
-  { brand: "Nutrify", code: "i015" },
-  { brand: "Ocean Drop", code: "LUISAVOGT20" },
-  { brand: "Pinc", code: "NUTRILUVOGT" },
-  { brand: "Profile Health", code: "NUTRILUISAVOGT" },
-  { brand: "Puravida", code: "LV77652" },
-  { brand: "Selvs", code: "NUTRILUVOGT" },
-  { brand: "Tocca!", code: "LUVOGT" },
-  { brand: "Vitafor", code: "LR20387VITAFOR" },
+export interface Coupon {
+  brand: string;
+  code: string;
+  /** Loja oficial da marca. */
+  url: string;
+  /** Arquivo em public/assets/images/marcas (360×144, sem a extensão). */
+  logo: string;
+  /** Fundo do cartão do logo, só para logos brancos. */
+  logoBg?: string;
+}
+
+// Só entram marcas com loja no ar e logo. Fora por enquanto: Nutflav (NUTRILUVOGT, https://www.nutflav.com.br/),
+// com o site em manutenção em 22/12/2026, e o cupom VOGT_LUISA, sem marca identificada no Canva.
+export const coupons: Coupon[] = [
+  { brand: "+Mu", code: "NUTRILUISAVOGT", url: "https://www.lojamaismu.com.br/", logo: "mais-mu" },
+  { brand: "Bhava", code: "NUTRILUVOGT", url: "https://vivabhava.com.br/", logo: "bhava" },
+  { brand: "Brazô", code: "NUTRILUISA10", url: "https://brazoalimentos.com.br/loja/", logo: "brazo" },
+  { brand: "Bready", code: "NUTRILUISAVOGT", url: "https://www.meubready.com.br/", logo: "bready" },
+  { brand: "Caffeine Army", code: "NUTRILUVOGT", url: "https://www.caffeinearmy.com.br/", logo: "caffeine-army" },
+  { brand: "Central Nutrition", code: "NUTRILUVOGT", url: "https://www.centralnutrition.com.br/", logo: "central-nutrition" },
+  { brand: "Dux Human Health", code: "PACLUISAVOGT", url: "https://www.duxhumanhealth.com/", logo: "dux" },
+  { brand: "GranoSquare", code: "NUTRILUVOGT", url: "https://www.granosquare.com.br/", logo: "granosquare" },
+  { brand: "Housewhey", code: "NUTRILUVOGT", url: "https://www.housewhey.com.br/", logo: "housewhey", logoBg: "#000000" },
+  { brand: "Irreal Snacks", code: "NUTRILUVOGT", url: "https://irrealsnacks.com.br/", logo: "irreal-snacks" },
+  { brand: "Jui", code: "NUTRILUISAVOGT", url: "https://vivajui.com.br/", logo: "jui" },
+  { brand: "Mahta", code: "NUTRILUVOGTMAHTA", url: "https://www.mahta.bio/", logo: "mahta" },
+  { brand: "Maïs Pura", code: "LUROCHA", url: "https://www.maispura.ind.br/", logo: "mais-pura" },
+  { brand: "Naked", code: "NUTRILUVOGT10", url: "https://nakednuts.com.br/", logo: "naked" },
+  { brand: "NaturalPure", code: "LUISA20387", url: "https://npnatural.com.br/", logo: "natural-pure" },
+  { brand: "New Nutrition", code: "NUTRILUISAVOGT", url: "https://www.newnutrition.com.br/", logo: "new-nutrition" },
+  { brand: "Nutrify", code: "i015", url: "https://www.nutrify.com.br/", logo: "nutrify" },
+  { brand: "Ocean Drop", code: "LUISAVOGT20", url: "https://www.oceandrop.com.br/", logo: "ocean-drop" },
+  { brand: "Pinc", code: "NUTRILUVOGT", url: "https://pincbar.com.br/", logo: "pinc" },
+  { brand: "Profile Health", code: "NUTRILUISAVOGT", url: "https://www.profilehealth.com.br/", logo: "profile-health", logoBg: "#036EB7" },
+  { brand: "Puravida", code: "LV77652", url: "https://www.puravida.com.br/mais-vendidos", logo: "puravida" },
+  { brand: "Selvs", code: "NUTRILUVOGT", url: "https://selvs.com.br/", logo: "selvs" },
+  { brand: "Tocca!", code: "LUVOGT", url: "https://www.tocca.com.br/", logo: "tocca" },
+  { brand: "Vitafor", code: "LR20387VITAFOR", url: "https://www.vitafor.com.br/", logo: "vitafor" },
 ];
 
 export const whatsappUrl = `https://wa.me/${site.phoneLink}?text=${encodeURIComponent("Olá, Luisa! Gostaria de mais informações sobre a consulta.")}`;
