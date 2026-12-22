@@ -2433,8 +2433,8 @@ body.menu-open {
 
 .coupon-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2444,17 +2444,14 @@ body.menu-open {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 14px;
-  padding: 14px;
+  gap: 8px;
+  padding: 8px;
   border: 1px solid var(--line);
   background: var(--paper);
 }
 
 .coupon-store {
-  display: grid;
-  gap: 10px;
-  color: var(--sage-dark);
-  text-decoration: none;
+  display: block;
 }
 
 .coupon-logo {
@@ -2468,29 +2465,9 @@ body.menu-open {
 .coupon-logo img {
   display: block;
   width: 100%;
-  max-width: 200px;
+  max-width: 130px;
   height: auto;
   margin: 0 auto;
-}
-
-.coupon-visit {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font: 600 .86rem/1.2 var(--sans);
-}
-
-.coupon-visit svg {
-  width: 15px;
-  height: 15px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-}
-
-.coupon-store:hover .coupon-visit {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .coupon-store:hover .coupon-logo {
@@ -2506,16 +2483,16 @@ body.menu-open {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
   width: 100%;
   min-height: 44px;
-  padding: 0 12px;
+  padding: 0 9px;
   border: 1px dashed var(--sage);
   border-radius: 4px;
   background: transparent;
   color: var(--sage-dark);
-  font: 600 .82rem/1.2 var(--sans);
-  letter-spacing: .03em;
+  font: 600 .75rem/1.2 var(--sans);
+  letter-spacing: 0;
   text-align: left;
   cursor: pointer;
   transition: background .2s ease;
@@ -2537,8 +2514,8 @@ body.menu-open {
 
 .coupon-code svg {
   flex: none;
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.8;
@@ -2552,37 +2529,38 @@ body.menu-open {
   clip-path: inset(50%);
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
   .coupon-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 760px) {
   .coupon-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(min(150px, calc(50% - 4px)), 1fr));
     gap: 8px;
   }
 
-  /* Uma linha por marca: logo de um lado, código do outro (sem quebrar o código). */
-  .coupon {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 192px;
-    align-items: center;
-    padding: 10px;
-  }
-
-  .coupon-store {
-    gap: 6px;
-  }
-
-  .coupon-visit {
-    justify-content: center;
-    font-size: .8rem;
-  }
-
   .coupon-code {
-    font-size: .78rem;
-    letter-spacing: 0;
+    gap: 4px;
+    padding: 0 6px;
+    font-size: .73rem;
+  }
+
+  .coupon-code svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+/* Telas muito estreitas: sem o ícone, para o código caber em uma linha. */
+@media (max-width: 380px) {
+  .coupon-code {
+    justify-content: center;
+    font-size: .7rem;
+  }
+
+  .coupon-code svg {
+    display: none;
   }
 }
